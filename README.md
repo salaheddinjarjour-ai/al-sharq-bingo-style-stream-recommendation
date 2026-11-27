@@ -199,5 +199,3 @@ npm run qr -- "https://<owner>.github.io/<repo>/test.html?site=1" test
 - Load it once on Wi-Fi; after that it also works offline.
 - Turn on **Guided Access** (Settings → Accessibility) to keep visitors inside the survey.
 - The result screen returns to the welcome screen by itself after `idleSeconds`.
-
-Sync test line: this is removed by the next sync.
