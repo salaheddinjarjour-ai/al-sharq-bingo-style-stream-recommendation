@@ -1,0 +1,25 @@
+{
+  "_note": "The three website forms, one page each (form.html?f=<id>). Field ids, types and options live here; labels in landing.<lang>.json. A form can give a field its own label under forms.<id>.labels. See CONTENT.md.",
+  "shared": [
+    { "id": "full_name", "type": "text", "required": true, "autocomplete": "name" },
+    { "id": "email", "type": "email", "required": true, "autocomplete": "email" },
+    { "id": "phone", "type": "tel", "required": true, "autocomplete": "tel" }
+  ],
+  "forms": [
+    {
+      "id": "join-hub",
+      "sheet": "Join a hub",
+      "fields": [{ "id": "why", "type": "textarea", "required": true }]
+    },
+    {
+      "id": "establish-hub",
+      "sheet": "Establish a hub",
+      "fields": [{ "id": "why", "type": "textarea", "required": true }]
+    },
+    {
+      "id": "join-program",
+      "sheet": "Join a program",
+      "fields": [{ "id": "why", "type": "textarea", "required": true }]
+    }
+  ]
+}

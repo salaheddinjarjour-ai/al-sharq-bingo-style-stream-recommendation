@@ -1,0 +1,171 @@
+{
+  "meta": {
+    "title": "Al Sharq Youth · Ağa katıl",
+    "description": "Al Sharq Youth, genç liderleri ve değişim yaratanları birbirine bağlayan ve güçlendiren küresel bir ekosistemdir. Bir hub’a katıl, bir hub kur ya da bir akışa katıl."
+  },
+  "links": {
+    "learnMore": "https://youth.sharqforum.org/"
+  },
+  "nav": {
+    "home": "Al Sharq Youth",
+    "back": "Al Sharq Youth’a dön"
+  },
+  "hero": {
+    "eyebrow": "Al Sharq Youth ağına katıl",
+    "title": "Geleceği şekillendiren bir nesil.",
+    "lede": "Al Sharq Youth, genç liderleri ve değişim yaratanları birbirine bağlayan ve güçlendiren küresel bir ekosistemdir. Birlikte siyasi, ekonomik ve sosyal reformu, iş birliğini ve bütünleşmeyi ilerletirler.",
+    "stats": [
+      [
+        "45",
+        "hub"
+      ],
+      [
+        "800+",
+        "üye"
+      ],
+      [
+        "40+",
+        "ülke"
+      ]
+    ],
+    "ctaInvolve": "Sen de katıl",
+    "ctaLearn": "Daha fazla bilgi",
+    "networkLabel": "Birbirine bağlı insanlardan ve hub’lardan oluşan bir ağ"
+  },
+  "about": {
+    "eyebrow": "Biz kimiz",
+    "title": "İlham ver. Güçlendir. Bağlan.",
+    "body": "Al Sharq Youth, genç liderleri ve değişim yaratanları tek bir küresel ağda bir araya getirir. Sohbete katılmak, kendi insanlarını bulmak, bir lider olarak gelişmek ve fikirleri ve girişimleri ileri taşımak için bir alandır.",
+    "valuesTitle": "Bizi değerler birleştirir",
+    "values": [
+      "Ümmet odaklı",
+      "Geleceğe dönük",
+      "Amaç odaklı",
+      "İyimser",
+      "Bilgiyle yol alan",
+      "Bağlantılı ve becerikli"
+    ],
+    "philosophyTitle": "Değişim felsefesi",
+    "philosophy": "Ağların öngörülemez ve karmaşık bir dünyada daha hızlı, daha akıllı ve daha dayanıklı olduğuna inanan bir ağ modeli."
+  },
+  "path": {
+    "eyebrow": "Nasıl çalışıyoruz",
+    "title": "Etkiye giden yolun burada başlıyor!",
+    "lede": "Al Sharq Youth şu yollarla etki yaratır:",
+    "items": [
+      [
+        "Anlatıları şekillendirmek",
+        "Sohbete katıl. Divanlarda, kamusal diyaloglarda ve düşündüren tartışmalarda yer al."
+      ],
+      [
+        "Gençleri bağlamak ve harekete geçirmek",
+        "Ağını bul. Harekete geç. Dünyanın dört bir yanındaki değişim yaratanlarla bağlantı kur, hub’lara katıl, etkinliklerde ve girişimlerde birlikte çalış."
+      ],
+      [
+        "Liderleri ve kurucuları güçlendirmek",
+        "Bir lider olarak geliş. Etki için inşa et. Al Sharq Youth akışlarını keşfet."
+      ],
+      [
+        "Etkiyi ve nüfuzu büyütmek",
+        "Etkini daha ileri taşı. Fikirleri ve girişimleri ilerletmek için başkalarıyla iş birliği yap."
+      ]
+    ]
+  },
+  "streams": {
+    "eyebrow": "Üç destek akışı",
+    "title": "Al Sharq Youth ile gelişmenin yolları",
+    "F": {
+      "name": "Fellowship",
+      "line": "3 aylık bir liderlik yolculuğu: düşünürler ve uygulayıcılarla fikirler, sistemler, medya ve belirsizlikte liderlik üzerine altı modül.",
+      "time": "Haftada 5–10 saat"
+    },
+    "I": {
+      "name": "Impact",
+      "line": "Bir fikri, atölyeler ve mentorlarla hub’ında bir topluluk girişimine dönüştürmek için üç ay. Mevcut bir proje gerekmez.",
+      "time": "Haftada 5–10 saat"
+    },
+    "H": {
+      "name": "Hub’lar",
+      "line": "Üyelerin buluştuğu, tartışmalar düzenlediği ve yerel ve bölgesel etki yaratan projeler yürüttüğü şehir temelli alanlar.",
+      "time": "Her zaman katılabilirsin"
+    },
+    "note": "Destek akışlarına başvurular Al Sharq Forum 2026’dan sonra açılacak. Aşağıdan ilgini bildir, seninle iletişime geçelim."
+  },
+  "journey": {
+    "eyebrow": "Sen de katıl",
+    "title": "Yolculuğun burada başlıyor",
+    "start": "Başla"
+  },
+  "next": {
+    "title": "Bir sonraki adımı at",
+    "lede": "Üyelik fırsatlarını keşfet ve sen de katıl.",
+    "test": "Yolunu bulamadın mı? Testi çöz!"
+  },
+  "closing": "Keşfet. Bağlan. Harekete geç.",
+  "forms": {
+    "join-hub": {
+      "title": "Bir hub’a katıl",
+      "line": "Küresel bir ağa açılan yerel kapını keşfet.",
+      "labels": {
+        "why": "Bir hub’a katılmakla neden ilgileniyorsun?"
+      }
+    },
+    "establish-hub": {
+      "title": "Bir hub kur",
+      "line": "Büyüyen bir topluluklar ve etkinlikler ağının parçası ol.",
+      "labels": {
+        "why": "Bir hub kurmakla neden ilgileniyorsun?"
+      }
+    },
+    "join-program": {
+      "title": "Bir akışa katıl",
+      "line": "Divan, Fellowship ve Impact Platformu ile fırsatları keşfet.",
+      "labels": {
+        "why": "Bir akışa katılmakla neden ilgileniyorsun?"
+      }
+    }
+  },
+  "fields": {
+    "full_name": {
+      "label": "Ad soyad"
+    },
+    "email": {
+      "label": "E-posta adresi"
+    },
+    "phone": {
+      "label": "Telefon numarası",
+      "hint": "Ülke koduyla, örneğin +90 …"
+    },
+    "why": {
+      "label": "Neden ilgileniyorsun?",
+      "hint": "Birkaç cümle yeterli."
+    }
+  },
+  "form": {
+    "required": "Zorunlu",
+    "optional": "isteğe bağlı",
+    "choose": "Seç…",
+    "consent": "Al Sharq Youth’un bu bilgileri saklamasını ve bu talep hakkında benimle iletişime geçmesini kabul ediyorum.",
+    "privacy": "Bilgilerin yalnızca Al Sharq Youth ekibine gider ve yalnızca bu talep için kullanılır.",
+    "submit": "Gönder",
+    "sending": "Gönderiliyor…",
+    "fixErrors": "Lütfen işaretli alanları kontrol et.",
+    "missing": "Lütfen burayı doldur.",
+    "badEmail": "Lütfen geçerli bir e-posta adresi gir.",
+    "badUrl": "Lütfen https:// ile başlayan tam bir bağlantı gir.",
+    "fromTest": "Test eşleşmen: {stream}",
+    "success": {
+      "title": "Teşekkürler, {name}!",
+      "body": "Bilgilerin bize ulaştı. Al Sharq Youth ekibi e-posta ile iletişime geçecek.",
+      "home": "Al Sharq Youth’a dön"
+    },
+    "offline": "Çevrimdışısın. Formun bu cihazda kaydedildi ve tekrar bağlandığında gönderilecek.",
+    "badPhone": "Lütfen en az 7 haneli bir telefon numarası gir.",
+    "unknown": "Bu form bulunamadı."
+  },
+  "footer": {
+    "line": "Al Sharq Youth, Al Sharq Forum’un bir parçasıdır.",
+    "site": "youth.sharqforum.org’u ziyaret et"
+  },
+  "draftNote": "Taslak çeviri."
+}

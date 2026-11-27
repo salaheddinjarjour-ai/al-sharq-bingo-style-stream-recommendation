@@ -1,0 +1,251 @@
+{
+  "ui": {
+    "title": "Akışını<br>Keşfet",
+    "lede": "Sana yakın olan kareyi işaretle, kartı doldur ve tombala! Ait olduğun yerle tanış.",
+    "fine": "{n} soru, 2 dakika. Testin sonunda, başvurular açıldığında sana haber verebilmemiz için adını, e-postanı ve telefon numaranı soracağız.",
+    "begin": "Başla",
+    "back": "Geri",
+    "next": "İleri",
+    "seeMatch": "Eşleşmemi gör",
+    "startOver": "Baştan başla",
+    "questionOf": "Soru {i} / {n}",
+    "practicalNote": " · puan yok, sadece kurallar",
+    "scaleAsk": "Bu sana ne kadar benziyor?",
+    "yourCard": "KARTIN",
+    "answered": "{a} / {n} cevaplandı",
+    "cardHint": "Her bir cevap yıldıza giden bir yola çıkıyor. Soruları doldur ve tombala de.",
+    "yourMatch": "Eşleşmen",
+    "nextStep": "Sonraki adımın",
+    "matchBreakdown": "Her akışa ne kadar yakınsın",
+    "percent": "%{p}",
+    "idle": "Sonraki ziyaretçi için {s} saniye içinde başa döner.",
+    "thatsMe": "Bu benim!",
+    "ticketNo": "No.",
+    "draftNote": "Taslak çeviri.",
+    "sound": "Sesi aç veya kapat",
+    "applyTo": "{stream} için başvur"
+  },
+  "streams": {
+    "F": "Fellowship",
+    "I": "Impact",
+    "H": "Hub’lar"
+  },
+  "steps": {
+    "apply": "Başvurular Al Sharq Forum 2026’dan sonra açılıyor. 2027 ilgi formuna bilgilerini bırak. Ağ üyelerine özel kontenjan var.",
+    "over35": "Bir hub’a profesyonel olarak katkı sun: mentorluk, konuşma ya da eğitim. {stream}’ı bir arkadaşına öner.",
+    "lowTime": "Yerel hub’ınla başla. {stream} haftada 5 ila 10 saat istiyor; daha çok vaktin olduğunda başvur."
+  },
+  "scale": [
+    "Bana hiç benzemiyor",
+    "Biraz",
+    "Çoğunlukla",
+    "Tam olarak ben"
+  ],
+  "cells": [
+    [
+      "Etkileyici bir fikir",
+      "Podcast",
+      "Çay ve çekirdek",
+      "Notlar",
+      "Harekete geçmek"
+    ],
+    [
+      "Gece kuşu",
+      "Münazara",
+      "Listeler",
+      "Planlama",
+      "Abur cubur"
+    ],
+    [
+      "İnsanlar",
+      "Buluşma",
+      "JOKER",
+      "Ekip",
+      "Siyaset"
+    ],
+    [
+      "Grup çalışması",
+      "İnşa etmek",
+      "Hafta sonu aktivitesi",
+      "Liderlik",
+      "Eğitimci"
+    ],
+    [
+      "Başlat",
+      "Farklı hikâyeler",
+      "Şehir hayatı",
+      "Niçin?",
+      "Kitaplar"
+    ]
+  ],
+  "choices": {
+    "free-evening": {
+      "q": "Boş bir akşamda seni nerede buluruz?",
+      "answers": {
+        "a": "Kütüphanede, ümmetin tarihini okurken",
+        "b": "Bir söyleşi ya da sohbet halkasında",
+        "c": "Bilgisayarımda, kendi projemi geliştirirken",
+        "d": "Şehrimdeki gençlerle gönüllü bir etkinlikte"
+      }
+    },
+    "ummah-crisis": {
+      "q": "Ümmetin bir parçası bir krizle sarsıldığında ilk ne yaparsın?",
+      "answers": {
+        "a": "Krizin köklerini ve bölgenin tarihini öğrenirim",
+        "b": "Pratik bir yardım yolu tasarlarım",
+        "c": "Topluluğumda bir dayanışma etkinliği düzenlerim",
+        "d": "Olanlar hakkında farkındalık yayarım"
+      }
+    },
+    "group-role": {
+      "q": "Grup çalışmasında genelde sen…",
+      "answers": {
+        "a": "Ekibi ortak hedefte buluşturursun",
+        "b": "Fikri plana dönüştürürsün",
+        "c": "İşi sonunda bitirirsin",
+        "d": "Kimseyi dışarıda bırakmazsın"
+      }
+    },
+    "friends-ask": {
+      "q": "Arkadaşların sana genelde ne için gelir?",
+      "answers": {
+        "a": "Önemli bir karar verirken fikir almak için",
+        "b": "Dağınık bir fikri toparlamak için",
+        "c": "Bir gezi ya da buluşma ayarlamak için",
+        "d": "Gönüllü olabilecekleri bir yer bulmak için"
+      }
+    },
+    "ummah-challenges": {
+      "q": "Ümmetin zorluklarını düşündüğünde…",
+      "answers": {
+        "a": "Köklerini anlamak istersin",
+        "b": "Fark yaratacak bir şey başlatmak istersin",
+        "c": "Gençlerin söz sahibi olmasını istersin",
+        "d": "Topluluğunda aktif olmak istersin"
+      }
+    },
+    "weekend": {
+      "q": "İyi geçmiş bir hafta sonu…",
+      "answers": {
+        "a": "İyi bir kitap ve sohbet",
+        "b": "Ekiple bir şey inşa etmek",
+        "c": "Bir gönüllülük günü",
+        "d": "Bölgemdeki gençler için bir buluşma düzenlemek"
+      }
+    },
+    "learn-best": {
+      "q": "En iyi nasıl öğrenirsin?",
+      "answers": {
+        "a": "Okuyup fikirleri birleştirerek",
+        "b": "Öğrendiklerimi başkalarıyla paylaşarak",
+        "c": "Uygulamalı deneyimle",
+        "d": "Bir grupla birlikte"
+      }
+    },
+    "good-leader": {
+      "q": "Sence bir liderin en önemli becerisi nedir?",
+      "answers": {
+        "a": "Karar vermeden önce dinlemek",
+        "b": "Büyük resmi görmek",
+        "c": "Planları sonuca dönüştürmek",
+        "d": "Herkesi işin içine katmak"
+      }
+    },
+    "new-project": {
+      "q": "Ekibin yeni bir projeye başlıyor. İlk adımın ne olur?",
+      "answers": {
+        "a": "Önce gerçek ihtiyacı araştırırsın",
+        "b": "Net hedefli bir proje tasarlarsın",
+        "c": "Projeden bir fikri hemen denersin",
+        "d": "Sonraki adımı belirlemek için ekibine danışırsın"
+      }
+    },
+    "next-year": {
+      "q": "Gelecek yılı verimli bir yıl yapan ne olur?",
+      "answers": {
+        "a": "Lider olarak gelişmek",
+        "b": "Kendi girişimimi başlatmak",
+        "c": "Ait olduğum topluluğu bulmak",
+        "d": "Ümmetimin meselelerini derinden anlamak"
+      }
+    }
+  },
+  "statements": {
+    "why-first": "Ümmetin neden bugünkü durumda olduğunu derinlemesine incelemeyi severim.",
+    "conversations": "Ümmetin farklı yerlerinden gençlerle derin sohbetler yapmaktan keyif alırım.",
+    "direction": "Ekibim ya da arkadaşlarım anlaşamadığında, ortak bir noktada buluşmamıza yardım ederim.",
+    "sketch-fix": "Ümmetin karşılaştığı bir sorunu gördüğümde onu nasıl çözebileceğimi düşünmeye başlarım.",
+    "idea-project": "Ümmete hizmet edebilecek bir girişim fikrim var.",
+    "show-up": "Topluluğum için bir etkinlik düzenlediğimde insanlar katılır.",
+    "decisions": "Ümmetin ihtiyaç duyduğu değişimin bir parçası olmak isterim, önce kendi topluluğumdan başlayarak.",
+    "local-group": "Birlikte tanışıp konuşabileceğimiz; ümmet için çalışabileceğimiz bir yerel grubumun olmasını isterim.",
+    "build-learn": "Bir fikri hızlıca deneyip işe yarayıp yaramadığını görmeyi severim.",
+    "public-life": "Topluluğumla birlikte ümmetin bir meselesi hakkında farkındalık kampanyası başlatmak isterim."
+  },
+  "practical": {
+    "time": {
+      "q": "Dürüst olalım: haftada kaç saat ayırabilirsin?",
+      "answers": {
+        "h1-2": "Bir iki saat",
+        "h3-4": "3 ila 4 saat",
+        "h5-10": "5 ila 10 saat",
+        "h10-plus": "10’dan fazla"
+      }
+    },
+    "age": {
+      "q": "Peki kaç yaşındasın?",
+      "answers": {
+        "under-18": "18 altı",
+        "18-21": "18 ila 21",
+        "22-35": "22 ila 35",
+        "over-35": "35 üstü"
+      }
+    }
+  },
+  "personality": {
+    "types": {
+      "big": {
+        "name": "Bütüncül Düşünen",
+        "line": "Sebepleri sorgular ve ipuçlarını birleştirirsin."
+      },
+      "dial": {
+        "name": "Sohbet Başlatan",
+        "line": "En iyi konuşarak düşünürsün."
+      },
+      "lead": {
+        "name": "Sakin Lider",
+        "line": "İnsanlar sana bakar, sen önce dinlersin."
+      },
+      "design": {
+        "name": "Sorun Çözücü",
+        "line": "Bir sorun görür, çözümünü çizersin."
+      },
+      "launch": {
+        "name": "Başlatıcı",
+        "line": "Konuşmaktansa yapmayı seçersin."
+      },
+      "mobil": {
+        "name": "Harekete Geçiren",
+        "line": "Önemli olduğunda insanları harekete geçirirsin."
+      },
+      "civic": {
+        "name": "Değişim Arayan",
+        "line": "Kimin, neden karar verdiğini bilmek istersin."
+      },
+      "hub": {
+        "name": "Köprü Kuran",
+        "line": "Yaşadığın yeri bir topluluğa dönüştürürsün."
+      }
+    },
+    "areas": {
+      "big": "Büyük resmi görmek",
+      "dial": "Diyalog",
+      "lead": "Liderlik",
+      "design": "Tasarım",
+      "launch": "Harekete geçmek",
+      "mobil": "Harekete geçirme",
+      "civic": "Sivil toplum",
+      "hub": "Topluluk"
+    }
+  }
+}

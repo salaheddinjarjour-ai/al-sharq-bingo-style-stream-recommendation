@@ -1,0 +1,251 @@
+{
+  "ui": {
+    "title": "Find<br>Your<br>Stream",
+    "lede": "Stamp the square that sounds like you. Fill your card, shout bingo, meet your stream.",
+    "fine": "{n} questions, about two minutes. At the end we ask for your name, email and phone number so we can tell you when applications open.",
+    "begin": "Begin",
+    "back": "Back",
+    "next": "Next",
+    "seeMatch": "See my match",
+    "startOver": "Start over",
+    "questionOf": "Question {i} of {n}",
+    "practicalNote": " · no points, just the rules",
+    "scaleAsk": "How much is this like you?",
+    "yourCard": "YOUR CARD",
+    "answered": "{a} of {n} answered",
+    "cardHint": "Each stream owns one line through the star. Fill it and shout bingo.",
+    "yourMatch": "Your match",
+    "nextStep": "Your next step",
+    "matchBreakdown": "How close you are to each stream",
+    "percent": "{p}%",
+    "idle": "Back to the welcome screen in {s} seconds for the next visitor.",
+    "thatsMe": "That’s me!",
+    "ticketNo": "No.",
+    "draftNote": "",
+    "sound": "Sound on or off",
+    "applyTo": "Apply to {stream}"
+  },
+  "streams": {
+    "F": "Fellowship",
+    "I": "Impact",
+    "H": "Hubs"
+  },
+  "steps": {
+    "apply": "Applications open after Al Sharq Forum 2026. Leave your details on the 2027 interest form. Network members get special places.",
+    "over35": "Contribute to a hub as a professional: mentor, speak or train. Pass {stream} on to a friend.",
+    "lowTime": "Start at your local hub. {stream} asks 5 to 10 hours a week, so keep it for when you have more time."
+  },
+  "scale": [
+    "Not like me",
+    "A little",
+    "Mostly",
+    "Very much like me"
+  ],
+  "cells": [
+    [
+      "Big ideas",
+      "Podcast",
+      "Tea & talk",
+      "Notes",
+      "Spark"
+    ],
+    [
+      "Late night",
+      "Debate",
+      "Lists",
+      "Plans",
+      "Snacks"
+    ],
+    [
+      "People",
+      "Rally",
+      "FREE",
+      "Hub",
+      "Policy"
+    ],
+    [
+      "Group chat",
+      "Build",
+      "Weekend",
+      "Lead",
+      "Mentor"
+    ],
+    [
+      "Launch",
+      "Stories",
+      "City",
+      "Why?",
+      "Books"
+    ]
+  ],
+  "choices": {
+    "free-evening": {
+      "q": "On a free evening, where would we find you?",
+      "answers": {
+        "a": "At the library, reading Ummah history",
+        "b": "At a talk or discussion circle",
+        "c": "On my laptop, building my project",
+        "d": "Volunteering with youth in my city"
+      }
+    },
+    "ummah-crisis": {
+      "q": "When a crisis hits part of the Ummah, what do you do first?",
+      "answers": {
+        "a": "Study the crisis roots and regional history",
+        "b": "Design a practical way to help",
+        "c": "Organise a solidarity event locally",
+        "d": "Spread awareness about what’s happening"
+      }
+    },
+    "group-role": {
+      "q": "In group work, you’re usually the one who…",
+      "answers": {
+        "a": "Unites the team on one goal",
+        "b": "Turns the idea into a plan",
+        "c": "Gets it done in the end",
+        "d": "Makes sure everyone is included"
+      }
+    },
+    "friends-ask": {
+      "q": "Friends usually come to you for…",
+      "answers": {
+        "a": "Advice on a big decision",
+        "b": "Shaping a rough idea",
+        "c": "Organising an outing or get-together",
+        "d": "Finding a place to volunteer"
+      }
+    },
+    "ummah-challenges": {
+      "q": "When you think about the Ummah’s challenges, you…",
+      "answers": {
+        "a": "Want to understand the roots",
+        "b": "Want to start something that helps",
+        "c": "Want youth to have a say",
+        "d": "Want to be active in your community"
+      }
+    },
+    "weekend": {
+      "q": "A weekend you’d call well spent…",
+      "answers": {
+        "a": "A good book and a discussion",
+        "b": "Building something with a team",
+        "c": "A volunteering day",
+        "d": "Hosting a meet-up for local youth"
+      }
+    },
+    "learn-best": {
+      "q": "You learn best by…",
+      "answers": {
+        "a": "Reading and connecting ideas",
+        "b": "Sharing what I learn with others",
+        "c": "Hands-on practice",
+        "d": "Learning alongside a group"
+      }
+    },
+    "good-leader": {
+      "q": "In your view, what is a leader’s most important skill?",
+      "answers": {
+        "a": "Listening before deciding",
+        "b": "Seeing the bigger picture",
+        "c": "Turning plans into results",
+        "d": "Getting everyone involved"
+      }
+    },
+    "new-project": {
+      "q": "Your team is starting a new project. What’s your first step?",
+      "answers": {
+        "a": "Study the real need first",
+        "b": "Design a project with clear goals",
+        "c": "Pilot one idea from the project",
+        "d": "Consult the team on next steps"
+      }
+    },
+    "next-year": {
+      "q": "What would make next year a fruitful one?",
+      "answers": {
+        "a": "Growing as a leader",
+        "b": "Launching my own initiative",
+        "c": "Finding a community I belong to",
+        "d": "Understanding the Ummah’s issues deeply"
+      }
+    }
+  },
+  "statements": {
+    "why-first": "I want to understand why the Ummah is where it is today.",
+    "conversations": "I enjoy deep conversations with young people from across the Ummah.",
+    "direction": "When my team or friends can’t agree, I help us find common ground.",
+    "sketch-fix": "When I see a problem facing the Ummah, I start thinking about how to solve it.",
+    "idea-project": "I have an idea for an initiative that could serve the Ummah.",
+    "show-up": "When I organise an activity for my community, people join in.",
+    "decisions": "I want to be part of the change the Ummah needs, starting in my own community.",
+    "local-group": "I want a local group where we meet, talk and work for the Ummah.",
+    "build-learn": "I like testing an idea quickly to see if it works.",
+    "public-life": "I’d like to start an awareness campaign with my community about an issue facing the Ummah."
+  },
+  "practical": {
+    "time": {
+      "q": "Honestly, how many hours a week could you give?",
+      "answers": {
+        "h1-2": "An hour or two",
+        "h3-4": "3 to 4 hours",
+        "h5-10": "5 to 10 hours",
+        "h10-plus": "More than 10"
+      }
+    },
+    "age": {
+      "q": "And how old are you?",
+      "answers": {
+        "under-18": "Under 18",
+        "18-21": "18 to 21",
+        "22-35": "22 to 35",
+        "over-35": "Over 35"
+      }
+    }
+  },
+  "personality": {
+    "types": {
+      "big": {
+        "name": "The Big-Picture Thinker",
+        "line": "You always ask why, and connect the dots."
+      },
+      "dial": {
+        "name": "The Conversation Starter",
+        "line": "You think best by talking it through."
+      },
+      "lead": {
+        "name": "The Steady Leader",
+        "line": "People look to you, and you listen first."
+      },
+      "design": {
+        "name": "The Problem Solver",
+        "line": "You see a problem and sketch a fix."
+      },
+      "launch": {
+        "name": "The Starter",
+        "line": "You’d rather build it than talk about it."
+      },
+      "mobil": {
+        "name": "The Rallier",
+        "line": "When it matters, you get people moving."
+      },
+      "civic": {
+        "name": "The Change Seeker",
+        "line": "You want to know who decides, and why."
+      },
+      "hub": {
+        "name": "The Bridge Builder",
+        "line": "You turn where you live into a community."
+      }
+    },
+    "areas": {
+      "big": "Big picture",
+      "dial": "Dialogue",
+      "lead": "Leading",
+      "design": "Designing",
+      "launch": "Launching",
+      "mobil": "Rallying",
+      "civic": "Civic",
+      "hub": "Community"
+    }
+  }
+}
