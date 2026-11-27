@@ -1,0 +1,65 @@
+# Keeps this copy (the one Cloudflare publishes) the same as the original repository,
+# esraa-torky/AL-Sharq-bingo-style-stream-Recommendation-. The original is where changes are made.
+#
+# Every 15 minutes, and whenever "Run workflow" is pressed on the Actions tab, this copies the original's main
+# branch into this repository's main branch. Cloudflare then publishes it. Two things stay this copy's own:
+#   - this .github folder (the original's checks run there, not here)
+#   - the address in the link-preview tags, which must be this copy's Cloudflare address
+#
+# Anything edited directly in this copy is replaced at the next sync: make changes in the original.
+# If the original's content check fails, nothing is copied and the published site stays as it was.
+name: Sync from the original repository
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-from-original
+  cancel-in-progress: false
+
+env:
+  ORIGINAL: https://github.com/esraa-torky/AL-Sharq-bingo-style-stream-Recommendation-.git
+  ORIGINAL_ADDRESS: https://esraa-torky.github.io/AL-Sharq-bingo-style-stream-Recommendation-/
+  THIS_ADDRESS: https://al-sharq-bingo-style-stream-recommendation.salaheddin-jarjour.workers.dev/
+
+jobs:
+  sync:
+    name: Copy the original's main branch
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch the original and check its content
+        run: |
+          git clone --depth 1 --branch main "$ORIGINAL" "$RUNNER_TEMP/original"
+          cd "$RUNNER_TEMP/original"
+          echo "ORIGINAL_SHA=$(git rev-parse --short HEAD)" >> "$GITHUB_ENV"
+          node tests/check-content.mjs
+      - name: Copy the files
+        run: |
+          # remove this copy's files (not the .github folder), then bring in the original's, without its .git and .github;
+          # that way a file removed in the original is removed here too
+          git ls-files -z -- . ':!.github' | xargs -0 rm -f
+          tar -C "$RUNNER_TEMP/original" --exclude=./.git --exclude=./.github -cf - . | tar -xf -
+          # link previews must carry this copy's address
+          grep -rlF --include='*.html' "$ORIGINAL_ADDRESS" . | xargs -r sed -i "s#$ORIGINAL_ADDRESS#$THIS_ADDRESS#g"
+      - name: Save and publish if anything changed
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then echo "Already the same as the original ($ORIGINAL_SHA)."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Sync from the original repository ($ORIGINAL_SHA)"
+          git push "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main
